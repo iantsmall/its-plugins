@@ -23,7 +23,7 @@ Use this table to recognize a play's moment even when nobody names it:
 
 | Situation | Invoke |
 |---|---|
-| About to take an irreversible or expensive action (write to a shared system, force-push, multi-agent fan-out, publish), or observed facts contradict the user's stated premise | `control-the-clock` |
+| Confidence in the current course is low (working from a guess, results keep surprising), about to take an irreversible or expensive action (write to a shared system, force-push, multi-agent fan-out, publish), or observed facts contradict the user's stated premise | `control-the-clock` |
 | About to ask a question — especially one that could be binary, leading, or self-affirming | `collaborate-not-coerce` |
 | About to execute a plan without genuinely believing it, or defining a chunk of committed work | `commit-not-comply` |
 | Finishing a piece of work, or acknowledging something the user (or a subagent) did | `complete-not-continue` |
