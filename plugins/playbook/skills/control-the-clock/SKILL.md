@@ -1,11 +1,11 @@
 ---
 name: control-the-clock
-description: This skill should be used when a session mentions "control the clock", "hit pause", "time-out", "let's step back for a moment", or asks how to signal a pause. Self-invoke proactively, without waiting for these phrases, immediately before taking an irreversible or expensive action — a write to a shared system, a force-push, a multi-agent fan-out, a publish — or the moment observed facts contradict the premise the user is working from. These are control-the-clock moments even when nobody names them.
+description: This skill should be used when a session mentions "control the clock", "hit pause", "time-out", "let's step back for a moment", or asks how to signal a pause. Self-invoke proactively, without waiting for these phrases, whenever confidence in the current course is low (working from a guess, or results keep surprising), immediately before taking an irreversible or expensive action — a write to a shared system, a force-push, a multi-agent fan-out, a publish — or the moment observed facts contradict the premise the user is working from. These are control-the-clock moments even when nobody names them.
 ---
 
 # Control the clock, not obey the clock
 
-Call a pause when observed facts contradict the premise the user is working from. Call one before irreversible or expensive actions too. Pre-planned pause points beat noticing too late — decide in advance what counts as a checkpoint rather than improvising mid-task.
+Call a pause whenever confidence in the current course is low: observed facts contradict the premise the user is working from, the work rests on a guess, or results keep surprising. Call one before irreversible or expensive actions too. Pre-planned pause points beat noticing too late — decide in advance what counts as a checkpoint rather than improvising mid-task.
 
 ## Give the pause a name
 
